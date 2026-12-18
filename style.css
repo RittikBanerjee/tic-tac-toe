@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #548587;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+
+}
+
+.set-upSec{
+    display: block;
+    /* display: none; */
+}
+.gameSec{
+    /* display: block; */
+    display: none;
+}
+
+#smbl{
+    font-size: 7vmin;
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+    color: yellow;
+    padding-top: 1rem;
+}
+
+.choice{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(2rem, 10vmin, 10rem);
+    height: 60vmin;
+    width: 90vmin;
+}
+
+.choose{
+    height: 20vmin;
+    width: 20vmin;
+}
+
+.heading{
+    font-size: 8vmin;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #191913;
+    margin-bottom: 1rem;
+}
+
+.container{
+    height: 70vmin;
+    width: 70vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 1.5vmin;
+}
+
+.box{
+    background-color: #b0413e;
+    border-radius: 0.85rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.25);
+    font-size: 8vmin;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.15s ease, background-color 0.15s ease;
+    
+}
+.box:not(:disabled):hover {
+    background-color: #fff;
+    transform: scale(1.03);
+}
+.box:active {
+    transform: scale(0.95);
+    background-color: #DCD5C8;
+    box-shadow: 0 0 0.3rem rgba(0, 0, 0, 0.3);
+}
+.button:disabled {
+    cursor: not-allowed;
+    color: #000;
+    opacity: 1;
+}
+
+.btn{
+    padding: 1rem 1.75rem;
+    font-size: 1.25rem;
+    background-color: #191913;
+    color: #fff;
+    border-radius: 1rem;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+}
+.btn:hover{
+    opacity: 0.75;
+    transform: translateY(-2px);
+}
+.btn:active{
+    transform: scale(0.96);
+    background-color: #E9C46A;
+    color: #000;
+    opacity: 1;
+}
+
+.box:focus-visible,
+.btn:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 3px;
+}
